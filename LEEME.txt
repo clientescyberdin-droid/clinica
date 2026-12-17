@@ -1,0 +1,25 @@
+CLÍNICA BIENESTAR — DEMO COMERCIAL
+
+Abrir index.html en un navegador. Requiere Internet para cargar Google Fonts e imágenes externas.
+
+Qué incluye:
+- Diseño responsive para escritorio y móvil.
+- Navegación móvil.
+- Secciones de servicios, equipo, nosotros, citas, preguntas frecuentes y contacto.
+- Formulario que prepara una solicitud para WhatsApp.
+- Botón flotante de WhatsApp.
+- CTA para que el propietario de una clínica solicite una propuesta web.
+
+Antes de mostrarla como demo:
+1. Edita script.js y cambia CLINIC_WHATSAPP por el número de prueba que quieras usar.
+2. El número de ejemplo 51999999999 es ficticio y no debe utilizarse para producción.
+3. La marca, dirección, horarios, teléfonos, servicios, perfiles y fotografías son demostrativos.
+4. Los perfiles médicos son ficticios. No presentarlos como personal real ni atribuirles credenciales reales.
+5. Sustituye imágenes de muestra por fotografías autorizadas de la clínica al desarrollar un proyecto real.
+6. El formulario abre WhatsApp; no guarda citas ni confirma disponibilidad.
+7. Para una clínica real, valida avisos de privacidad y consentimiento aplicables antes de recoger datos personales. Evita solicitar información médica sensible por canales no adecuados.
+
+Archivos:
+- index.html
+- styles.css
+- script.js

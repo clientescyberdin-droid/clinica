@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Demo de sitio web para clínica: conoce servicios, equipo médico y solicita una cita.">
+<meta name="theme-color" content="#0b625d">
+<title>Clínica Bienestar | Demo de sitio web</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="demo-strip"><span>MODELO DEMOSTRATIVO · CLÍNICA FICTICIA</span><a href="#propuesta">¿Quieres una web como esta? <b>Solicita una propuesta ↗</b></a></div>
+<header class="site-header">
+  <div class="container navline">
+    <a class="brand" href="#inicio"><span class="brand-symbol">✚</span><span><b>CLÍNICA</b><small>BIENESTAR</small></span></a>
+    <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#servicios">Servicios</a><a href="#especialistas">Especialistas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a>
+      <a class="button button-nav" href="#cita">Agendar cita <span>↗</span></a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" id="inicio">
+ <div class="container hero-layout">
+  <div class="hero-content">
+   <div class="eyebrow"><i></i> CUIDAMOS DE TI Y DE TU FAMILIA</div>
+   <h1>Tu salud merece una atención <em>que te dé confianza.</em></h1>
+   <p class="hero-desc">Atención médica cercana, orientación clara y profesionales preparados para acompañarte en el cuidado de tu bienestar.</p>
+   <div class="hero-buttons"><a class="button" href="#cita">Solicitar una cita <span>↗</span></a><a class="link-button" href="#servicios">Explorar servicios <span>→</span></a></div>
+   <div class="hero-points"><span>✓ Atención personalizada</span><span>✓ Información clara</span></div>
+  </div>
+  <div class="hero-art">
+   <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1100&q=85" alt="Profesional de salud en un consultorio" class="hero-photo">
+   <div class="hero-float"><span class="float-icon">♡</span><div><b>Tu bienestar es importante</b><small>Estamos aquí para orientarte.</small></div></div>
+   <div class="photo-tag">ATENCIÓN HUMANA · CUIDADO PROFESIONAL</div>
+  </div>
+ </div>
+</section>
+<section class="proof-band"><div class="container proof-grid">
+ <div><span class="proof-icon">◷</span><p><b>Horarios de atención</b><small>Lunes a sábado</small></p></div>
+ <div><span class="proof-icon">⌖</span><p><b>Ubicación accesible</b><small>Encuentra nuestra sede</small></p></div>
+ <div><span class="proof-icon">♡</span><p><b>Trato cercano</b><small>Te escuchamos y orientamos</small></p></div>
+ <div><span class="proof-icon">✚</span><p><b>Varias especialidades</b><small>Atención en un solo lugar</small></p></div>
+</div></section>
+
+<section class="section" id="servicios"><div class="container">
+ <div class="section-head"><div><div class="eyebrow">NUESTROS SERVICIOS</div><h2>Atención pensada<br>para cada necesidad.</h2></div><p>Conoce nuestras áreas de atención y encuentra la orientación que necesitas. Consulta disponibilidad con nuestro equipo.</p></div>
+ <div class="service-grid">
+  <article class="service-card"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80" alt="Consulta de medicina general"><div class="service-body"><span class="card-kicker">01 · CONSULTA</span><h3>Medicina general</h3><p>Evaluación médica, orientación y seguimiento de salud.</p><a href="#cita" data-service="Medicina general">Solicitar información <b>→</b></a></div></article>
+  <article class="service-card"><img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?auto=format&fit=crop&w=700&q=80" alt="Atención odontológica"><div class="service-body"><span class="card-kicker">02 · SALUD BUCAL</span><h3>Odontología</h3><p>Atención y orientación para el cuidado de tu salud bucal.</p><a href="#cita" data-service="Odontología">Solicitar información <b>→</b></a></div></article>
+  <article class="service-card"><img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=700&q=80" alt="Trabajo de laboratorio clínico"><div class="service-body"><span class="card-kicker">03 · DIAGNÓSTICO</span><h3>Laboratorio</h3><p>Consulta sobre pruebas disponibles y preparación requerida.</p><a href="#cita" data-service="Laboratorio">Consultar pruebas <b>→</b></a></div></article>
+  <article class="service-card"><img src="https://images.unsplash.com/photo-1632053002928-191f1e9c3e1b?auto=format&fit=crop&w=700&q=80" alt="Atención pediátrica"><div class="service-body"><span class="card-kicker">04 · FAMILIA</span><h3>Pediatría</h3><p>Orientación para el cuidado y control de la salud infantil.</p><a href="#cita" data-service="Pediatría">Solicitar información <b>→</b></a></div></article>
+ </div>
+</div></section>
+
+<section class="about-section" id="nosotros"><div class="container about-layout">
+ <div class="about-image-wrap"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Profesionales de salud trabajando en equipo"><div class="about-stamp"><b>Tu salud</b><span>en buenas manos</span></div></div>
+ <div class="about-copy"><div class="eyebrow">SOBRE CLÍNICA BIENESTAR</div><h2>La confianza también forma parte del cuidado.</h2><p>Creemos que una buena atención empieza por escuchar. Por eso buscamos ofrecer una experiencia respetuosa, ordenada y clara desde el primer contacto.</p>
+  <div class="values"><div><span>01</span><p><b>Escuchamos</b><small>Tomamos en cuenta tus dudas y necesidades.</small></p></div><div><span>02</span><p><b>Orientamos</b><small>Te explicamos los siguientes pasos con claridad.</small></p></div><div><span>03</span><p><b>Acompañamos</b><small>Buscamos que sepas cómo continuar tu atención.</small></p></div></div>
+  <a class="button" href="#contacto">Conoce nuestra clínica <span>↗</span></a>
+ </div>
+</div></section>
+
+<section class="section team-section" id="especialistas"><div class="container">
+ <div class="center-head"><div class="eyebrow">NUESTRO EQUIPO</div><h2>Profesionales para<br>acompañarte.</h2><p>Perfiles ilustrativos de esta demostración. Los nombres, credenciales y fotografías deben reemplazarse por información autorizada de la clínica real.</p></div>
+ <div class="team-grid">
+  <article class="doctor-card"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80" alt="Retrato ilustrativo de médico"><div><b>Dr. Andrés Ramírez</b><span>Medicina general · Perfil ficticio</span></div></article>
+  <article class="doctor-card"><img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=80" alt="Retrato ilustrativo de profesional de salud"><div><b>Dra. Valeria Torres</b><span>Odontología · Perfil ficticio</span></div></article>
+  <article class="doctor-card"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=80" alt="Retrato ilustrativo de profesional de salud"><div><b>Dra. Camila Flores</b><span>Pediatría · Perfil ficticio</span></div></article>
+ </div>
+</div></section>
+
+<section class="appointment-section" id="cita"><div class="container appointment-layout">
+ <div class="appointment-copy"><div class="eyebrow light">AGENDA TU ATENCIÓN</div><h2>Da el primer paso.<br>Nosotros te orientamos.</h2><p>Completa el formulario y continúa tu solicitud por WhatsApp. Nuestro equipo podrá confirmar la disponibilidad de la cita.</p><div class="appointment-assurance"><span>✓</span><p><b>Solicitud sencilla</b><small>La cita se confirma cuando el equipo de la clínica te responda.</small></p></div></div>
+ <form class="appointment-form" id="appointmentForm">
+  <div class="form-title"><div><span class="eyebrow">FORMULARIO DE CONTACTO</span><h3>Solicita una cita</h3></div><span class="form-step">01 / 01</span></div>
+  <label for="fullName">Nombre completo *</label><input id="fullName" name="fullName" required autocomplete="name" placeholder="Escribe tu nombre">
+  <div class="form-row"><div><label for="phone">Teléfono *</label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="Tu número"></div><div><label for="preferredDate">Fecha preferida</label><input id="preferredDate" name="preferredDate" type="date"></div></div>
+  <label for="specialty">Servicio que necesitas *</label><select id="specialty" name="specialty" required><option value="">Selecciona una opción</option><option>Medicina general</option><option>Odontología</option><option>Laboratorio</option><option>Pediatría</option><option>Necesito orientación</option></select>
+  <label for="notes">Comentario (opcional)</label><textarea id="notes" name="notes" rows="3" placeholder="Indica brevemente el motivo de tu consulta. No incluyas datos médicos sensibles."></textarea>
+  <button class="button submit-button" type="submit">Continuar por WhatsApp <span>↗</span></button>
+  <p class="form-note">Esta es una demostración. No ingreses información médica sensible. El envío no confirma una cita.</p><p class="form-error" id="formFeedback" role="status" aria-live="polite"></p>
+ </form>
+</div></section>
+
+<section class="faq-section section"><div class="container faq-layout"><div><div class="eyebrow">PREGUNTAS FRECUENTES</div><h2>Información antes<br>de tu visita.</h2><p>Resuelve algunas dudas comunes o comunícate con nuestro equipo.</p></div><div class="faq-list">
+ <details><summary>¿Cómo puedo reservar una cita?<span>+</span></summary><p>Completa el formulario de esta página y continúa por WhatsApp. El equipo confirmará la disponibilidad.</p></details>
+ <details><summary>¿Debo confirmar mi cita?<span>+</span></summary><p>Sí. La solicitud no representa una reserva confirmada. Espera la respuesta del personal de la clínica.</p></details>
+ <details><summary>¿Qué servicios están disponibles?<span>+</span></summary><p>Esta demo muestra medicina general, odontología, laboratorio y pediatría como ejemplos. La oferta real debe validarse con cada clínica.</p></details>
+ <details><summary>¿Dónde está ubicada la clínica?<span>+</span></summary><p>La dirección de esta demostración es ficticia y debe sustituirse por la dirección real de la sede.</p></details>
+</div></div></section>
+
+<section class="contact-section" id="contacto"><div class="container contact-layout"><div><div class="eyebrow">CONTÁCTANOS</div><h2>Estamos cerca<br>para orientarte.</h2><p>Comunícate para consultar horarios, servicios y disponibilidad.</p><a class="button button-outline" href="#cita">Solicitar una cita <span>↗</span></a></div><div class="contact-cards">
+ <div><span>⌖</span><p><small>UBICACIÓN</small><b>Dirección de ejemplo, ciudad</b></p></div><div><span>☎</span><p><small>TELÉFONO</small><b>+51 999 999 999</b></p></div><div><span>◷</span><p><small>HORARIO REFERENCIAL</small><b>Lun – Sáb · 8:00 a. m. – 7:00 p. m.</b></p></div><div><span>✉</span><p><small>CORREO</small><b>contacto@clinicabienestar.demo</b></p></div>
+ </div></div></section>
+
+<section class="agency-cta" id="propuesta"><div class="container agency-inner"><div><span class="eyebrow light">¿TIENES UNA CLÍNICA?</span><h2>Tu clínica también puede tener<br>una web como esta.</h2><p>Presenta tus servicios, facilita las consultas y recibe solicitudes de citas desde tu propia página.</p></div><a class="button button-white" href="https://wa.me/51999999999?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20una%20p%C3%A1gina%20web%20para%20mi%20cl%C3%ADnica." target="_blank" rel="noopener">Solicitar una propuesta <span>↗</span></a></div></section>
+</main>
+<footer class="footer"><div class="container footer-top"><a class="brand brand-footer" href="#inicio"><span class="brand-symbol">✚</span><span><b>CLÍNICA</b><small>BIENESTAR</small></span></a><p>Una demostración de sitio web para el sector salud.</p><a href="#inicio">Volver arriba ↑</a></div><div class="container footer-bottom">© <span id="year"></span> Clínica Bienestar · Marca y datos ficticios para demostración. <span>La información de este sitio no sustituye una evaluación médica profesional. Ante una emergencia, acude a urgencias.</span></div></footer>
+<a class="floating-whatsapp" id="whatsappLink" href="#" aria-label="Contactar por WhatsApp" title="Configura el número de WhatsApp en script.js">◔</a>
+<script src="script.js"></script>
+</body></html>
